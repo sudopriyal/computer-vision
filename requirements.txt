@@ -1,0 +1,4 @@
+# All dependencies used in this repo
+matplotlib
+numpy
+pandas
