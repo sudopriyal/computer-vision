@@ -1,2 +1,6 @@
 venv/
-ref*.ipynb
+ref*
+
+# KaggleHub downloaded datasets
+.complete
+.complete.*

@@ -3,3 +3,6 @@ matplotlib
 numpy
 pandas
 opencv-python
+kagglehub
+jupyter
+seaborn

@@ -44,12 +44,12 @@ Goal: Analysing and visualising image data.
 - Visualise pixel intensity distributions.
 - Compare histograms before and after processing.
 
-> Day 5: Advanced Plotting
-- Plot lines and scatter points.
-- Add titles, labels and legends.
-- Use plt.colorbar().
+> Day 5: Advanced Data Visualisation with Pandas + Matplotlib
 - Visualise coordinate positions.
 - Plot multiple data series.
+- Import large CSV datasets using Pandas
+- Visualise real-world datasets using Pandas and Matplotlib
+- Perform data analysis and visual storytelling
 
 > Day 6: NumPy for Coordinate Processing
 - Array indexing and slicing.
